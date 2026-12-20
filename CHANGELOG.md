@@ -1,5 +1,15 @@
 # DiabolicUI Reforged
 
+## v1.0.0-beta.6 · Build 0.17.6 · December 20, 2026
+
+[Download 0.17.6 for WoW 3.3.5a](./DiabolicUI-335a-0.17.6.zip)
+
+### Delete saved profiles
+
+- Open `/duic` → **Profiles** and click **Delete** beside a saved name. Choose **Confirm delete** to remove that profile or **Cancel** to keep it.
+- Deleting a profile preserves your current layout and other saved profiles. No UI reload is needed.
+- The list moves back one page if you delete the last entry on the final page. Switching pages cancels a pending deletion.
+
 ## v1.0.0-beta.5 · Build 0.17.5 · December 20, 2026
 
 [Download 0.17.5 for WoW 3.3.5a](./DiabolicUI-335a-0.17.5.zip)
