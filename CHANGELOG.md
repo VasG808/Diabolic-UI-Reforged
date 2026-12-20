@@ -1,5 +1,28 @@
 # DiabolicUI Reforged
 
+## v1.0.0-beta.4 · Build 0.17.4 · December 20, 2026
+
+[Download 0.17.4 for WoW 3.3.5a](https://github.com/VasG808/Diabolic-UI-Reforged/raw/main/DiabolicUI-335a-0.17.4.zip)
+
+### Bank tooltip hotfix
+
+- Fixed an issue where hovering over items in the 28 built-in bank slots could show vendor or auction prices without the item details.
+- These slots now use the bank inventory lookup and fall back to the item link when needed. Equipped bank bags retain their existing behavior.
+
+This build also includes the minimap controls from 0.17.3. Only the latest ZIP is needed.
+
+## v1.0.0-beta.3 · Build 0.17.3 · December 20, 2026
+
+[Download 0.17.3 for WoW 3.3.5a](https://github.com/VasG808/Diabolic-UI-Reforged/raw/main/DiabolicUI-335a-0.17.3.zip)
+
+### Minimap clutter in battlegrounds
+
+Under `/duic` → Minimap → Group markers, choose when to show the colored party and raid circles. The setting leaves objective icons and your own arrow visible.
+
+- `/duimarkers bg` hides group circles in battlegrounds and restores them when you leave.
+- `/duimarkers off` hides them everywhere.
+- `/duimarkers on` restores the default display.
+
 ## v1.0.0-beta.2 · Build 0.17.2 · December 20, 2026
 
 [Download DiabolicUI-335a-0.17.2.zip](./DiabolicUI-335a-0.17.2.zip) for WoW 3.3.5a.
