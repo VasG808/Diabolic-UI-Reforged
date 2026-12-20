@@ -1,5 +1,13 @@
 # DiabolicUI Reforged
 
+## v1.0.0-beta.5 · Build 0.17.5 · December 20, 2026
+
+[Download 0.17.5 for WoW 3.3.5a](./DiabolicUI-335a-0.17.5.zip)
+
+### Death Knight blood runes
+
+Removed the small diamond inside the glowing blood drop on the action bar and the player, target, focus and target of target frames. Frost, Unholy and Death runes are unchanged.
+
 ## v1.0.0-beta.4 · Build 0.17.4 · December 20, 2026
 
 [Download 0.17.4 for WoW 3.3.5a](https://github.com/VasG808/Diabolic-UI-Reforged/raw/main/DiabolicUI-335a-0.17.4.zip)

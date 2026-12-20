@@ -2,13 +2,13 @@
 
 A Diablo-inspired interface for **World of Warcraft: Wrath of the Lich King 3.3.5a**. Build your layout around health and power orbs, choose which buffs stay visible, and switch between saved setups for raiding, battlegrounds, or leveling.
 
-**[Download Beta 4 · 0.17.4](https://github.com/VasG808/Diabolic-UI-Reforged/raw/main/DiabolicUI-335a-0.17.4.zip)** · [Changelog](https://github.com/VasG808/Diabolic-UI-Reforged/blob/main/CHANGELOG.md) · [Report a bug](https://github.com/VasG808/Diabolic-UI-Reforged/issues/new)
+**[Download Beta 5 · 0.17.5](https://github.com/VasG808/Diabolic-UI-Reforged/raw/main/DiabolicUI-335a-0.17.5.zip)** · [Changelog](https://github.com/VasG808/Diabolic-UI-Reforged/blob/main/CHANGELOG.md) · [Report a bug](https://github.com/VasG808/Diabolic-UI-Reforged/issues/new)
 
 [Install](#installation) · [Commands](#commands) · [Orbs](#orbs) · [Action bars](#action-bars) · [Unit frames](#unit-frames) · [Buffs and debuffs](#buffs-and-debuffs) · [Minimap](#minimap) · [Inventory and bank](#inventory-and-bank) · [Chat](#chat) · [Profiles](#profiles) · [Troubleshooting](#troubleshooting)
 
 ## Installation
 
-1. Close WoW and download the **0.17.4 ZIP** above. It includes the earlier fixes. You only need one version.
+1. Close WoW and download the **0.17.5 ZIP** above. It includes the earlier fixes. You only need one version.
 2. Extract the `DiabolicUI` folder into `World of Warcraft\Interface\AddOns\`. If updating, back up your settings and replace the old addon folder.
 3. Check that the file path ends in `Interface\AddOns\DiabolicUI\DiabolicUI.toc`. An extra folder level prevents WoW from finding the addon.
 4. Enable **DiabolicUI** in **AddOns** at character selection. If you use ArkInventory or another bag replacement, choose which addon will manage your bags.
