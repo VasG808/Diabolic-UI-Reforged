@@ -1,5 +1,17 @@
 # DiabolicUI Reforged
 
+## v1.0.0-beta.7 · Build 0.17.7 · December 22, 2026
+
+[Download 0.17.7 for WoW 3.3.5a](./DiabolicUI-335a-0.17.7.zip)
+
+### Unit frame tooltips
+
+- Hover over the **Group targeting** count to see the unit’s name, the count, and the players targeting it. The count and list use the same data for you, your party, or your raid. Players outside your group are excluded.
+- Your name is marked **(You)**. Realm names appear when available. Missing names appear as **Unknown**, and a message explains an empty list. Lists with more than 15 names split into two columns.
+- Hover over **Class / unit type** to read a player’s localized class name, such as **Paladin**. Non-player labels expand to **Pet**, **NPC**, **Elite**, **Rare**, **Rare elite**, or **World boss**.
+- The tooltips refresh as targets change, even when the cursor stays still. Moving off the detail restores the usual unit tooltip. Leaving or hiding the frame clears its tooltip.
+- Both features use the existing side panel controls on Player, Pet, Target, Target of Target, and Focus. Existing click controls and saved settings are unchanged.
+
 ## v1.0.0-beta.6 · Build 0.17.6 · December 20, 2026
 
 [Download 0.17.6 for WoW 3.3.5a](./DiabolicUI-335a-0.17.6.zip)

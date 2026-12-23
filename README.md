@@ -2,13 +2,13 @@
 
 A Diablo-inspired interface for **World of Warcraft: Wrath of the Lich King 3.3.5a**. Build your layout around health and power orbs, choose which buffs stay visible, and switch between saved setups for raiding, battlegrounds, or leveling.
 
-**[Download Beta 6 · 0.17.6](https://github.com/VasG808/Diabolic-UI-Reforged/raw/main/DiabolicUI-335a-0.17.6.zip)** · [Changelog](https://github.com/VasG808/Diabolic-UI-Reforged/blob/main/CHANGELOG.md) · [Report a bug](https://github.com/VasG808/Diabolic-UI-Reforged/issues/new)
+**[Download Beta 7 · 0.17.7](https://github.com/VasG808/Diabolic-UI-Reforged/raw/main/DiabolicUI-335a-0.17.7.zip)** · [Changelog](https://github.com/VasG808/Diabolic-UI-Reforged/blob/main/CHANGELOG.md) · [Report a bug](https://github.com/VasG808/Diabolic-UI-Reforged/issues/new)
 
 [Install](#installation) · [Commands](#commands) · [Orbs](#orbs) · [Action bars](#action-bars) · [Unit frames](#unit-frames) · [Buffs and debuffs](#buffs-and-debuffs) · [Minimap](#minimap) · [Inventory and bank](#inventory-and-bank) · [Chat](#chat) · [Profiles](#profiles) · [Troubleshooting](#troubleshooting)
 
 ## Installation
 
-1. Close WoW and download the **0.17.6 ZIP** above. It includes the earlier fixes. You only need one version.
+1. Close WoW and download the **0.17.7 ZIP** above. It includes the earlier fixes. You only need one version.
 2. Extract the `DiabolicUI` folder into `World of Warcraft\Interface\AddOns\`. If updating, back up your settings and replace the old addon folder.
 3. Check that the file path ends in `Interface\AddOns\DiabolicUI\DiabolicUI.toc`. An extra folder level prevents WoW from finding the addon.
 4. Enable **DiabolicUI** in **AddOns** at character selection. If you use ArkInventory or another bag replacement, choose which addon will manage your bags.
@@ -92,6 +92,15 @@ Configure **Player**, **Pet**, **Target**, **Target of Target**, and **Focus** s
 | Buffs and debuffs | Enable either row, show only your own effects, or enlarge yours. Your buffs scale to **1.25×** and your debuffs to **2×**. |
 | Target and Focus | Separate buff and debuff controls for icon size **14–48**, spacing **0–12**, and **1–16** per row. |
 | DK runes | Available on Player, Target, Target of Target, and Focus. Live cooldowns appear only when the frame represents your own Death Knight, including when you target or focus yourself. |
+
+#### Side panel tooltips
+
+In `/duic`, choose the unit frame and enable **Side panel**. Each detail has its own toggle.
+
+- **Group targeting** — Hover over the number to see who is targeting this unit. The list includes you and members of your party or raid whose targets WoW can identify. Your name is marked **(You)**. Lists of 16 or more names use two columns.
+- **Class / unit type** — Hover over a player’s icon to read their class, such as **Paladin**. For pets and NPCs, hover over the abbreviation to see its meaning, such as **Rare elite** for **R+**.
+
+Both tooltips refresh while the pointer stays in place. Move to the rest of the frame for the usual unit tooltip.
 
 #### Threat crystal
 
