@@ -2,14 +2,14 @@
 
 A Diablo-inspired interface for **World of Warcraft: Wrath of the Lich King 3.3.5a**. Build your layout around health and power orbs, choose which buffs stay visible, and switch between saved setups for raiding, battlegrounds, or leveling.
 
-**[Download Beta 7 · 0.17.7](https://github.com/VasG808/Diabolic-UI-Reforged/raw/main/DiabolicUI-335a-0.17.7.zip)** · [Changelog](https://github.com/VasG808/Diabolic-UI-Reforged/blob/main/CHANGELOG.md) · [Report a bug](https://github.com/VasG808/Diabolic-UI-Reforged/issues/new)
+**[Download Beta 8 · 0.18.8](https://github.com/VasG808/Diabolic-UI-Reforged/raw/main/DiabolicUI-335a-0.18.8.zip)** · [Changelog](https://github.com/VasG808/Diabolic-UI-Reforged/blob/main/CHANGELOG.md) · [Report a bug](https://github.com/VasG808/Diabolic-UI-Reforged/issues/new)
 
 [Install](#installation) · [Commands](#commands) · [Orbs](#orbs) · [Action bars](#action-bars) · [Unit frames](#unit-frames) · [Buffs and debuffs](#buffs-and-debuffs) · [Minimap](#minimap) · [Inventory and bank](#inventory-and-bank) · [Chat](#chat) · [Profiles](#profiles) · [Troubleshooting](#troubleshooting)
 
 ## Installation
 
-1. Close WoW and download the **0.17.7 ZIP** above. It includes the earlier fixes. You only need one version.
-2. Extract the `DiabolicUI` folder into `World of Warcraft\Interface\AddOns\`. If updating, back up your settings and replace the old addon folder.
+1. Close WoW and download the **0.18.8 ZIP** above. It includes the earlier fixes. You only need one version.
+2. Use **7-Zip** to open the LZMA-compressed ZIP if Windows reports an unsupported compression method. Extract the `DiabolicUI` folder into `World of Warcraft\Interface\AddOns\`. If updating, back up your settings and replace the old addon folder.
 3. Check that the file path ends in `Interface\AddOns\DiabolicUI\DiabolicUI.toc`. An extra folder level prevents WoW from finding the addon.
 4. Enable **DiabolicUI** in **AddOns** at character selection. If you use ArkInventory or another bag replacement, choose which addon will manage your bags.
 5. Log in and type **`/duic`**. Open **General** to choose modules, then use the individual pages to customize them. Click **Reload UI** when prompted.
@@ -39,6 +39,7 @@ Use the commands exactly as shown. Commands tied to an optional module become av
 | `/duiauras unlock` | Show handles for buffs, debuffs, enchants, and procs. |
 | `/duiauras lock` or `/duiauras` | Lock the aura groups. |
 | `/duiauras reset` | Restore all aura group positions. Per-buff rules stay saved. |
+| `/duigrid` | Toggle the alignment grid. |
 | `/duimap unlock` | Unlock the minimap. Drag its zone bar to move it. |
 | `/duimap lock` | Lock the minimap in place. |
 | `/duimap corner` | Return the minimap to the top-right corner and lock it. |
@@ -54,7 +55,14 @@ Use the commands exactly as shown. Commands tied to an optional module become av
 
 ## Settings guide
 
-**General** has switches for Orbs, Action Bars, Player, Pet, Target, Target of Target, Focus, Buffs, Debuffs, Minimap, Inventory, and Chat. **Party**, **Raid**, **Skins**, and **About** are reserved pages in this beta. The settings window’s footer **Reset Position** recenters that window. Each movable module has its own controls.
+**General** has switches for Orbs, Action Bars, Player, Pet, Target, Target of Target, Focus, Buffs, Debuffs, Minimap, Inventory, and Chat. **Party**, **Raid**, and **About** are reserved pages in this beta. The settings window’s footer **Reset Position** recenters that window. Each movable module has its own controls.
+
+### Skins and performance
+
+- **Skins** offers Original, Blackened Iron, Antique Bronze, and Gothic Stone. Each custom theme remembers its own border and accent colors. Choose a color, adjust the RGB sliders, or reset the theme colors.
+- Use **Toggle grid** or `/duigrid` to align frames. Choose a spacing and enable **Snap to grid on release** for supported frames. The grid hides during combat.
+- Enable screen-edge effects for combat or health at 30% or less.
+- In **Performance**, use **Measure updates** to collect call counts, total time and peak time for monitored updates. Stop measuring after a fight and use **Reset readings** before comparing another encounter. **Low impact preset** slows background checks and decorative motion.
 
 ### Orbs
 
@@ -148,7 +156,8 @@ Enable the square **Diabolic minimap**, then choose coordinates, clock, local or
 
 - **Group markers** controls the colored party and raid circles. Choose **Show**, **Hide in BGs**, or **Hide always**. Objective icons and your own arrow stay visible.
 - **Minimap button drawer** collects supported addon buttons. Click the arrow beneath the map to expand it. Use `/duipins` if an icon appears late.
-- **Frame style** options are Riveted Iron, Carved Bronze, Cathedral Stone, Skull Leather, Umber Bronze, Ravenwood, Ironbound, Royal Seal, and Gothic Cathedral.
+- **Frame style** options are Riveted Iron, Carved Bronze, Cathedral Stone, Skull Leather, Umber Bronze, Ravenwood, Ironbound, Royal Seal, Gothic Cathedral, and Weathered Iron. **Weathered Iron** is the default for new setups. Saved styles are preserved.
+- **DiabolicUI minimap pin** shows or hides the gold D immediately. Click it to open or close `/duic`. It appears first in the drawer or on the map edge when the drawer is off. Hiding this pin leaves other addons’ buttons alone.
 
 ### Inventory and bank
 
@@ -177,7 +186,7 @@ Visit a banker to open the bank and carried inventory together. The bank include
 | Wheel / Ctrl + wheel / Shift + wheel | Scroll one line, five lines, or jump to the top or bottom. The arrow buttons also navigate history. |
 | `/duicopy` | Select text, or press **Ctrl+A** then **Ctrl+C** to copy everything in the copy window. |
 
-**Chat settings** include warm tab accents, warm buttons, input styling, mouse-wheel scrolling, a more transparent panel, speech bubble styling, server timestamps in HH:MM, and chat locking. Enable speech bubbles in WoW for their styling to appear.
+**Chat settings** include warm tab accents, warm buttons, input styling, mouse-wheel scrolling, a transparent message area with solid controls and tabs, speech bubble styling, server timestamps in HH:MM, and chat locking. Enable speech bubbles in WoW for their styling to appear.
 
 **Message fading** hides text after 15 seconds. **Panel fading** is separate. Choose idle opacity of 20%, 35%, 50%, or 65% and a delay of 0, 3, 5, 10, 15, or 30 seconds. Set the delay to **0** to keep the background from fading.
 

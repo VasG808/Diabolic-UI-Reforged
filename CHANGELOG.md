@@ -1,5 +1,27 @@
 # DiabolicUI Reforged
 
+## v1.0.0-beta.8 · Build 0.18.8 · December 22, 2026
+
+[Download 0.18.8 for WoW 3.3.5a](./DiabolicUI-335a-0.18.8.zip) · Use 7-Zip for LZMA extraction.
+
+### Minimap
+
+- Weathered Iron surrounds the zone name, map, coordinates and clock with a single frame. Both sizes align with the top-right corner. Removed the black rectangle above the drawer and matched its close button to Inventory.
+- New setups start with Weathered Iron. Existing frame choices and custom positions remain intact. Use `/duimap corner` to reset position.
+- Added the gold D settings button and addon title icon for Addon Control Panel. Toggle **DiabolicUI minimap pin** under **/duic → Minimap** without hiding other icons. The drawer rearranges the remaining buttons when the pin is hidden.
+
+### Chat, inventory and bank
+
+- Added Weathered Iron trim, red corner stones and a visible bottom diamond. Tiled Black Slate covers the panels and bag footers without stretching.
+- Fixed overlapping native chat tabs and kept the tab bar and left controls solid while the message area fades or becomes transparent.
+- Improved bag capacity labels and restored a red chest icon for the 28 built-in bank slots.
+
+### Skins, performance and unit frames
+
+- Added three themes with saved border and accent colors, an alignment grid (`/duigrid`), optional snapping and combat and low-health effects.
+- Added an optional low-impact preset and module timing controls. Shared group target lookups reduce duplicate work in raids.
+- Matched the rune frame’s center diamond to the red chat gems.
+
 ## v1.0.0-beta.7 · Build 0.17.7 · December 22, 2026
 
 [Download 0.17.7 for WoW 3.3.5a](./DiabolicUI-335a-0.17.7.zip)
