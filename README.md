@@ -2,13 +2,13 @@
 
 A Diablo-inspired interface for **World of Warcraft: Wrath of the Lich King 3.3.5a**. Build your layout around health and power orbs, choose which buffs stay visible, and switch between saved setups for raiding, battlegrounds, or leveling.
 
-**[Download Beta 8 · 0.18.8](https://github.com/VasG808/Diabolic-UI-Reforged/raw/main/DiabolicUI-335a-0.18.8.zip)** · [Changelog](https://github.com/VasG808/Diabolic-UI-Reforged/blob/main/CHANGELOG.md) · [Report a bug](https://github.com/VasG808/Diabolic-UI-Reforged/issues/new)
+**[Download Beta 9 · 0.18.9](https://github.com/VasG808/Diabolic-UI-Reforged/raw/main/DiabolicUI-335a-0.18.9.zip)** · [Changelog](https://github.com/VasG808/Diabolic-UI-Reforged/blob/main/CHANGELOG.md) · [Report a bug](https://github.com/VasG808/Diabolic-UI-Reforged/issues/new)
 
 [Install](#installation) · [Commands](#commands) · [Orbs](#orbs) · [Action bars](#action-bars) · [Unit frames](#unit-frames) · [Buffs and debuffs](#buffs-and-debuffs) · [Minimap](#minimap) · [Inventory and bank](#inventory-and-bank) · [Chat](#chat) · [Profiles](#profiles) · [Troubleshooting](#troubleshooting)
 
 ## Installation
 
-1. Close WoW and download the **0.18.8 ZIP** above. It includes the earlier fixes. You only need one version.
+1. Close WoW and download the **0.18.9 ZIP** above. It includes the earlier fixes. You only need one version.
 2. Use **7-Zip** to open the LZMA-compressed ZIP if Windows reports an unsupported compression method. Extract the `DiabolicUI` folder into `World of Warcraft\Interface\AddOns\`. If updating, back up your settings and replace the old addon folder.
 3. Check that the file path ends in `Interface\AddOns\DiabolicUI\DiabolicUI.toc`. An extra folder level prevents WoW from finding the addon.
 4. Enable **DiabolicUI** in **AddOns** at character selection. If you use ArkInventory or another bag replacement, choose which addon will manage your bags.
@@ -176,13 +176,19 @@ Visit a banker to open the bank and carried inventory together. The bank include
 
 ### Chat
 
+**Select a tab, then press Enter or click the message area.** Guild opens Guild chat, General opens Say, and Trade and Global follow their current channel numbers. Party, Raid, Officer and Battleground also open their matching chat modes.
+
+- **Whisper** remembers the recipient during your session. If there is no recent recipient, type a name after `/w`. Reply shortcuts still target the person you are replying to.
+- **Custom tabs** remember the last chat destination used on that tab for each character across logins. Named channel tabs follow the channel name. If the channel is unavailable, choose another destination at the slash prompt.
+- The tab settings store no message text or whisper recipients on disk.
+
 | Control | Action |
 | --- | --- |
 | Speech bubble | Left-click to minimize or expand. Right-click to copy the active chat history. |
 | Gear | Open the chat menu. Click again to close it. |
 | Padlock | Lock or unlock movement and resizing. Extra tabs fit within a locked frame. |
 | Top border / bottom-right grip | Move or resize while unlocked. The brass grip appears only when unlocked. |
-| Message area | Left-click a message or blank space to open Say. Links retain their usual actions. Clicking outside cancels a mouse-opened draft without sending it. Enter opens the usual chat input. |
+| Message area | Click or press Enter to type in the selected tab’s destination. Links keep their usual actions. Clicking outside cancels a mouse-opened draft without sending it. |
 | Wheel / Ctrl + wheel / Shift + wheel | Scroll one line, five lines, or jump to the top or bottom. The arrow buttons also navigate history. |
 | `/duicopy` | Select text, or press **Ctrl+A** then **Ctrl+C** to copy everything in the copy window. |
 

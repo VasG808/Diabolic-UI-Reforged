@@ -1,5 +1,16 @@
 # DiabolicUI Reforged
 
+## v1.0.0-beta.9 · Build 0.18.9 · December 23, 2026
+
+[Download 0.18.9 for WoW 3.3.5a](./DiabolicUI-335a-0.18.9.zip) · Use 7-Zip for LZMA extraction.
+
+### Chat tab hotfix
+
+- Fixed clicks opening Say and Enter using the last active input box. Both now use the selected tab, even when several tabs share one input box.
+- Guild, Officer, Party, Raid and Battleground open their corresponding chat modes. General still opens Say.
+- Trade and Global follow channel names when numbers change. An unavailable channel opens a slash prompt and displays a warning.
+- Custom tabs remember their last destination per character across logins. Whisper recipients stay in memory for the current session. Explicit replies and slash commands retain their intended targets.
+
 ## v1.0.0-beta.8 · Build 0.18.8 · December 22, 2026
 
 [Download 0.18.8 for WoW 3.3.5a](./DiabolicUI-335a-0.18.8.zip) · Use 7-Zip for LZMA extraction.
